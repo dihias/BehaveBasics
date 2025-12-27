@@ -2,19 +2,15 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="902aff90-e693-406f-9993-fa3a242847bd" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BehaveBasics.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/behave.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/department.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/environment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/google_search.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/google_search_outline.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/steps/department_step.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/features/steps/search_steps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/1166c2c3-1d3a-4732-92b8-b80259b987bb-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/4d239e7b-f175-4084-95fc-8131ea4bc142-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/7279eb58-8e37-4269-948a-eff03f2291cd-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/817cbf41-58f6-4e8a-b340-e0bc1caad4ca-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/e2d6969b-ccf2-484e-8a4b-d71252ce2751-result.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/allure_reports/f7cbdbe4-81bb-45d0-a956-2a12e9790aa1-attachment.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/features/department.feature" beforeDir="false" afterPath="$PROJECT_DIR$/features/department.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/features/steps/search_steps.py" beforeDir="false" afterPath="$PROJECT_DIR$/features/steps/search_steps.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,21 +35,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.search_steps.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "/home/dihia/PycharmProjects/BehaveBasics/features",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.search_steps.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/dihia/PycharmProjects/BehaveBasics&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/features" />
@@ -79,11 +75,22 @@
       <option name="presentableId" value="Default" />
       <updated>1766849298933</updated>
       <workItem from="1766849300060" duration="9088000" />
+      <workItem from="1766862426185" duration="1865000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/features/steps/search_steps.py</url>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/BehaveBasics$search_steps.coverage" NAME="search_steps Coverage Results" MODIFIED="1766850460539" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/features/steps" />

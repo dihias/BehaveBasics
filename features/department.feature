@@ -1,3 +1,4 @@
+@smoke
 Feature: Count total people in each department
 
   Scenario: Verify no. of people in each department
